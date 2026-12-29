@@ -91,4 +91,4 @@ python3 lisya.pyw
 
 Код под [MIT](LICENSE). Картинки под другими условиями: [все права защищены](LICENSE-ART.md), рисовала их нейросеть. Чужие библиотеки перечислены в [THIRD_PARTY.md](THIRD_PARTY.md), в установщике для Windows они уже внутри.
 
-Написано с помощью Claude. Автор: Kotik, Telegram [@kotik3528](https://t.me/kotik3528).
+Написано с помощью Claude. Автор: koteika3528, Telegram [@kotik3528](https://t.me/kotik3528).

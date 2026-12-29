@@ -2,7 +2,7 @@
 
 Covers everything in `lisya/sprites` and `docs`.
 
-Copyright (c) 2026 Kotik (Telegram @kotik3528). All rights reserved.
+Copyright (c) 2026 koteika3528 (Telegram @kotik3528). All rights reserved.
 
 The character and her animation frames were made with an image-generating neural network, then cut and assembled by the author.
 
@@ -12,7 +12,7 @@ You may keep these files and run the program with them for yourself. You may not
 
 Относится ко всему, что лежит в `lisya/sprites` и `docs`.
 
-© 2026 Kotik (Telegram @kotik3528). Все права защищены.
+© 2026 koteika3528 (Telegram @kotik3528). Все права защищены.
 
 Персонаж и кадры сделаны нейросетью, нарезал и собрал их автор.
 
